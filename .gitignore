@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# App-generated output — don't commit real scan results or encrypted files
+scan_*.txt
+scan_*.json
+*.enc
+*.dec
+history_export*.json
+*.html
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
